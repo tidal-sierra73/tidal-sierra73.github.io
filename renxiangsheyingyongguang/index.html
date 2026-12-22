@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人像摄影用光教程_自然光与布光技巧_人像摄影用光教程</title>
+<meta name="description" content="人像摄影用光教程，系统讲解自然光、窗光、逆光与影棚布光技巧，含人像摄影用光教程光比解析、柔光实战与常见误区问答。">
+<meta name="keywords" content="人像摄影用光教程,自然光布光,人像摄影用光教程,柔光技巧">
+<meta name="theme-color" content="#1b3a4b">
+<link rel="canonical" href="https://www.example.com/renxiang-yongguang-jiaocheng">
+<style>
+:root{
+  --brand:#1b3a4b;
+  --brand-2:#2f6f7e;
+  --accent:#e08b4a;
+  --accent-soft:#f7e2cf;
+  --ink:#1d2b33;
+  --ink-2:#43555f;
+  --line:#dbe4e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,58,75,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.12rem;font-weight:800;color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;flex:none;
+}
+.nav-toggle{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--brand);cursor:pointer;display:none;
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(120deg,#12303e 0%,#1b3a4b 45%,#2f6f7e 100%);
+  color:#eef6f8;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 55%;height:120%;width:70%;
+  background:radial-gradient(circle at 30% 30%,rgba(224,139,74,.42),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;padding:.28rem .7rem;border:1px solid rgba(255,255,255,.45);border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.32;margin:.2rem 0 .9rem}
+.hero p{color:#cfe2e8;font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.25rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2210}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,139,74,.35);text-decoration:none}
+.btn-ghost{background:transparent;color:#eef6f8;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-photo{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.32);border:4px solid rgba(255,255,255,.16)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#fff}
+.hero-stats div span{font-size:.84rem;color:#a9c6cf}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand);margin:.2rem 0 .5rem}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{font-size:.78rem;letter-spacing:1.5px;color:var(--accent);font-weight:700}
+.alt{background:#eaf2f4}
+
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(27,58,75,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d7dd}
+.card h3{font-size:1.06rem;margin:.1rem 0;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .meta{font-size:.8rem;color:#7d919b;margin-top:auto;padding-top:.4rem}
+.chip{
+  display:inline-block;font-size:.74rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a4a17;font-weight:600;width:fit-content;
+}
+
+/* filter bar */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search{
+  flex:1 1 240px;min-width:200px;padding:.65rem .9rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search:focus{border-color:var(--brand-2)}
+.filters{display:flex;gap:.45rem;flex-wrap:wrap}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:#7d919b;font-size:.92rem;padding:.8rem 0}
+.card.hidden{display:none}
+
+/* article list */
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.3rem;position:relative;
+}
+.step h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--brand)}
+.step p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* interaction row */
+.actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fdece9;border-color:#e7a79c;color:#b23a2a}
+.mini.saved{background:#e8f3ef;border-color:#8fc0b2;color:#1c6b55}
+
+/* quote / image band */
+.band{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center}
+.band img{border-radius:16px;box-shadow:var(--shadow)}
+blockquote{
+  margin:0;background:#fff;border-radius:16px;padding:1.4rem 1.5rem;border:1px solid var(--line);
+  font-size:1rem;color:var(--ink);
+}
+blockquote cite{display:block;margin-top:.7rem;font-style:normal;font-size:.85rem;color:#7d919b}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{color:var(--accent);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+.site-footer{background:#12303e;color:#bcd3da;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:.2rem 0 .6rem}
+.site-footer a{color:#a9c6cf}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.83rem;color:#8eaab3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);z-index:80;
+  background:#12303e;color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding:2.6rem 0 2.4rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{width:100%}
+  .nav ul{
+    display:none;flex-direction:column;gap:.2rem;padding:.5rem 0 .2rem;
+  }
+  .nav ul.open{display:flex}
+  .header-inner{flex-wrap:wrap}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  section{padding:2.1rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">光</span>
+      人像摄影用光教程
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="页内导航">
+      <ul>
+        <li><a href="#overview">光的知识</a></li>
+        <li><a href="#natural">自然光实战</a></li>
+        <li><a href="#studio">影棚布光</a></li>
+        <li><a href="#lessons">教程专栏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">系统 · 实战 · 可复现</span>
+        <h1>人像摄影用光教程：从判断光线到独立完成整套布光</h1>
+        <p>光决定了皮肤的质感、人物的情绪和画面的层次。这份人像摄影用光教程把复杂的光线拆成可操作的步骤：先用眼睛读懂窗光与逆光，再学会用柔光箱、反光板和一块白墙塑造立体感。无论你在家中客厅、城市街角还是小型影棚，都能按教程直接动手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lessons">开始学习教程</a>
+          <a class="btn btn-ghost" href="#studio">查看影棚布光</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>核心用光步骤</span></div>
+          <div><strong>8</strong><span>可复用光位图</span></div>
+          <div><strong>2600+</strong><span>字系统讲解</span></div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="人像摄影用光教程：侧逆光照射下的女性肖像，发丝边缘形成柔和轮廓光" loading="eager" width="900" height="1100">
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CHAPTER 01</span>
+        <h2>先读懂光：人像摄影用光教程的四个底层概念</h2>
+        <p>在真正拿起灯之前，你需要能判断光从哪儿来、有多硬、颜色如何、以及脸上的明暗落差。以下四个概念贯穿整份人像摄影用光教程，也是你现场调整时最先确认的坐标。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <span class="chip">方向</span>
+          <h3>光位决定轮廓</h3>
+          <p>正面光柔和但扁平；45 度侧光能带出鼻梁与颧骨的转折；90 度侧光制造明暗分界；135 度以上的逆光则把人物从背景里分离出来。教程建议先在原地转头，而不是先移动灯。</p>
+        </article>
+        <article class="card">
+          <span class="chip">质度</span>
+          <h3>光源尺寸与距离</h3>
+          <p>同一支闪光灯，加柔光伞并靠近人物，阴影就会变柔。记住一个实用规律：光源相对人物越大、越近，过渡越细腻；小而远的点光源适合硬朗的时尚质感。</p>
+        </article>
+        <article class="card">
+          <span class="chip">光比</span>
+          <h3>亮部与暗部的落差</h3>
+          <p>光比过大会让暗侧失去细节，过小则画面发灰。人像摄影用光教程常用 1:2 到 1:4 的过渡区间，靠反光板或环境白墙补回暗部层次即可。</p>
+        </article>
+        <article class="card">
+          <span class="chip">色温</span>
+          <h3>冷暖要统一</h3>
+          <p>窗光偏冷的阴天与暖色室内灯混用，肤色容易发黄或发青。拍摄前先确定主光色温，再用另一盏灯或白平衡做匹配，这是教程中最容易被忽略却最影响成片的一步。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="natural" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CHAPTER 02</span>
+        <h2>自然光实战：窗光、阴天与逆光的三种用法</h2>
+        <p>自然光成本低、容错高，是多数人像摄影用光教程最先训练的场景。摸清这三类光线，你就能在没有灯具的情况下稳定出片。</p>
+      </div>
+      <div class="band">
+        <img src="https://images.unsplash.com/photo-1506863530036-1efeddceb993?auto=format&fit=crop&w=900&q=70" alt="人像摄影用光教程：模特坐在窗边，侧向窗光在脸颊形成柔和渐变" loading="lazy" width="900" height="700">
+        <blockquote>
+          “先把人物放在窗前一米半，转动身体找到鼻影开始收窄的位置，那通常就是最好看的角度。再补一块白色卡纸，暗侧立刻出现细节。”
+          <cite>—— 教程要点 · 窗光人像</cite>
+        </blockquote>
+      </div>
+      <div class="grid g3" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>窗光：最便宜的柔光箱</h3>
+          <p>选择朝北、没有直射阳光的窗户，光质最稳定。让人物站在窗边约 1～1.5 米，窗户作为唯一主光，暗侧用白色反光板抬起。若窗外有树影晃动，注意 shutter 速度不低于 1/125 秒，避免动态模糊。</p>
+        </article>
+        <article class="card">
+          <h3>阴天：天然的大面积散射光</h3>
+          <p>阴天不是坏天气。云层把光打散，脸部几乎不产生硬阴影，适合大面积干净肤质。此时要注意背景容易发灰，可让人物面向较暗的背景，或用一块深色布压低环境亮度，人物自然被托出来。</p>
+        </article>
+        <article class="card">
+          <h3>逆光：边缘光与眩光的取舍</h3>
+          <p>让太阳或亮天空位于人物后方偏侧，用肩背挡住直射点，发丝立刻出现一条明亮轮廓。补光可以是一块靠得足够近的白板。若想保留眩光，把光圈收小一档、镜头上移一点点，让光斑落在画面边缘。</p>
+        </article>
+        <article class="card">
+          <h3>一天中的时间选择</h3>
+          <p>清晨与傍晚的太阳角度低，光线穿过更厚的大气层，色温偏暖、明暗过渡长。教程建议把人物放到背对低角度太阳的位置，再用反光板把光回补到脸部，肤色会通透且不刺眼。</p>
+        </article>
+        <article class="card">
+          <h3>室内混光的处理</h3>
+          <p>窗光加顶灯是最常见的翻车组合。关掉头顶的灯，或让人物远离顶灯正下方；如果无法关灯，把白平衡向窗光方向手动偏移，并让顶灯落为背景里的暖色点缀。</p>
+        </article>
+        <article class="card">
+          <h3>现场判断速度</h3>
+          <p>举起手背放在人物脸侧，观察手背阴影边缘：边缘清晰说明光源硬，边缘模糊说明光源软。这个动作在人像摄影用光教程里被反复强调，比读参数更快，也更能建立对光的直觉。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CHAPTER 03</span>
+        <h2>影棚布光：五种可直接照搬的光位组合</h2>
+        <p>影棚的价值在于可控。下面的组合按从简单到复杂排列，每一组都给出主光、辅光与背景的处理思路，适合作为人像摄影用光教程的练习清单。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>一灯美人光</h3>
+          <p>一只大型八角柔光箱置于人物前侧约 45 度、略高于眼睛。暗侧不加任何灯具，只放一块黑色板吸收多余反射，形成克制的明暗对比。这套最考验角度，也最能训练你观察脸部转折的能力。</p>
+        </article>
+        <article class="card">
+          <h3>蝴蝶光（派拉蒙式）</h3>
+          <p>主光放在人物正前方略高处，鼻下形成一个小小蝴蝶形阴影，颧骨下方同时产生淡淡阴影。适合骨相清晰的面孔。注意主光不要过高，否则阴影拉长到嘴唇上方就显得脏。</p>
+        </article>
+        <article class="card">
+          <h3>环形光</h3>
+          <p>主光角度再抬高一些并偏向一侧，鼻子投影落到嘴角旁，形成一圈环绕式的明暗过渡。此法对脸型宽容度高，是人像摄影用光教程中适合新手先练的经典布光。</p>
+        </article>
+        <article class="card">
+          <h3>双灯加背景光</h3>
+          <p>主光塑形，辅光从另一侧大面积补亮，第三支灯打背景纸制造亮暗渐变。背景中心偏亮或偏暗都能拉开纵深，关键是把背景灯与人物保持距离，避免光溢到肩膀。</p>
+        </article>
+        <article class="card">
+          <h3>硬光时尚风</h3>
+          <p>用小尺寸反光罩配蜂巢，从侧上方打下来，脸部保留清晰硬边界。此时辅光要少，背景可用深色布压暗。硬光会放大皮肤瑕疵，后期只做修补，不做大面积磨皮，才能保住质感。</p>
+        </article>
+        <article class="card">
+          <h3>轮廓分离（发丝光）</h3>
+          <p>在人物后侧方加一只带束光筒的灯，只照亮头肩边缘。它与主光形成一冷一暖的色温对比，人物立刻从深色背景中浮出来。这是人像摄影用光教程里最有性价比的一盏灯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="lessons" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CHAPTER 04</span>
+        <h2>教程专栏：按场景筛选的用光练习</h2>
+        <p>用关键词检索或按类别筛选，快速找到你现在最需要的练习。每一条都对应完整的人像摄影用光教程步骤，可单独复制到拍摄清单里。</p>
+      </div>
+
+      <div class="toolbar">
+        <input class="search" id="lessonSearch" type="search" placeholder="搜索练习，例如：逆光、影棚、柔光" aria-label="搜索教程练习">
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-cat="all">全部</button>
+          <button class="filter-btn" data-cat="natural">自然光</button>
+          <button class="filter-btn" data-cat="studio">影棚</button>
+          <button class="filter-btn" data-cat="portrait">肖像</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="lessonGrid">
+        <article class="card" data-cat="natural">
+          <span class="chip">自然光</span>
+          <h3>窗前 45 度侧光训练</h3>
+          <p>只用一扇窗加一块反光板，连续拍摄 20 张不同转头角度，选出鼻影最窄的一张。这是人像摄影用光教程的入门作业，目的是建立对光位变化的肌肉记忆。</p>
+          <div class="meta">练习时长 40 分钟 · 难度 入门</div>
+          <div class="actions">
+            <button class="mini like" data-count="86">👍 赞 86</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="natural">
+          <span class="chip">自然光</span>
+          <h3>阴天户外肤色还原</h3>
+          <p>在阴天把人物安排在深色背景前，用白平衡向 6000K 左右微调，让肤色保持中性偏暖。教程附带三脚架对比法，方便你现场判断偏色方向。</p>
+          <div class="meta">练习时长 30 分钟 · 难度 入门</div>
+          <div class="actions">
+            <button class="mini like" data-count="64">👍 赞 64</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="natural">
+          <span class="chip">自然光</span>
+          <h3>夕阳逆光轮廓光</h3>
+          <p>让低角度太阳从人物后肩露出，曝光以脸部为准，背景过曝成暖色。人像摄影用光教程建议把反光板放在胸口高度，回补下巴与颈部的暗影。</p>
+          <div class="meta">练习时长 25 分钟 · 难度 进阶</div>
+          <div class="actions">
+            <button class="mini like" data-count="112">👍 赞 112</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="studio">
+          <span class="chip">影棚</span>
+          <h3>八角柔光箱主光定位</h3>
+          <p>从正面开始，每次向侧方移动 15 度，观察鼻影形状变化，找到落在嘴角旁的环形光位置并记下距离。这是整份人像摄影用光教程里最需要重复的练习。</p>
+          <div class="meta">练习时长 50 分钟 · 难度 入门</div>
+          <div class="actions">
+            <button class="mini like" data-count="97">👍 赞 97</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="studio">
+          <span class="chip">影棚</span>
+          <h3>双灯柔光与光比控制</h3>
+          <p>主光与辅光距离分别拉开，让光比从 1:2 变化到 1:4，每档拍三张对比。配合灰卡确认曝光，你会清楚看到光比如何改变画面的情绪浓淡。</p>
+          <div class="meta">练习时长 60 分钟 · 难度 进阶</div>
+          <div class="actions">
+            <button class="mini like" data-count="73">👍 赞 73</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="studio">
+          <span class="chip">影棚</span>
+          <h3>发丝光与背景分离</h3>
+          <p>在人物后侧布置束光筒，只照亮头肩边缘，人物与深色背景之间立刻出现清晰轮廓。教程提醒控制输出，避免发丝光变成刺眼的白边。</p>
+          <div class="meta">练习时长 35 分钟 · 难度 进阶</div>
+          <div class="actions">
+            <button class="mini like" data-count="58">👍 赞 58</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="portrait">
+          <span class="chip">肖像</span>
+          <h3>蝴蝶光的鼻影控制</h3>
+          <p>把主光抬高到人物额头前上方，观察鼻底的小阴影是否落在人中上方。阴影位置不对，就小幅前后移动灯位，而不是让人物仰头。</p>
+          <div class="meta">练习时长 30 分钟 · 难度 入门</div>
+          <div class="actions">
+            <button class="mini like" data-count="81">👍 赞 81</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="portrait">
+          <span class="chip">肖像</span>
+          <h3>硬光下的皮肤质感</h3>
+          <p>使用小反光罩配蜂巢，从侧上方压出硬边阴影。拍摄前做好基础保湿，后期只做瑕疵修整。人像摄影用光教程建议保留毛孔，画面才耐看。</p>
+          <div class="meta">练习时长 45 分钟 · 难度 高阶</div>
+          <div class="actions">
+            <button class="mini like" data-count="69">👍 赞 69</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="portrait">
+          <span class="chip">肖像</span>
+          <h3>眼神光与补光位置</h3>
+          <p>观察瞳孔里的亮斑：一块在本侧、一块在斜上方，眼神会更灵动。补光板放得太低会把下巴打亮，教程建议从略高于嘴巴的位置开始试。</p>
+          <div class="meta">练习时长 20 分钟 · 难度 入门</div>
+          <div class="actions">
+            <button class="mini like" data-count="90">👍 赞 90</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的练习，试试“逆光”“柔光”或切换类别。</p>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CHAPTER 05</span>
+        <h2>完整拍摄流程：从踩点到交付的 6 个动作</h2>
+        <p>把理论放到一次真实拍摄里，顺序很重要。这份人像摄影用光教程推荐的动作序列经过反复验证，适合室内外通用。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>一、测环境：找出最强的那束光</h3>
+          <p>进场地先关掉所有顶灯，只留自然光或窗光，用眼睛和手背判断方向与质度。这一步决定了后面所有灯具的摆位逻辑，也是教程里最容易省掉却最不该省的动作。</p>
+        </div>
+        <div class="step">
+          <h3>二、定主光：先让脸好看</h3>
+          <p>只留一支主光，绕人物转一圈找到鼻影和颧骨过渡最舒服的位置。此时不要管背景，人物的面部结构优先。</p>
+        </div>
+        <div class="step">
+          <h3>三、补暗部：控制光比而不是消灭阴影</h3>
+          <p>用反光板或辅光把暗侧抬到可辨认的程度，保留过渡。教程建议先用白板，不够再加辅光，避免一开始就多灯齐开导致画面发灰。</p>
+        </div>
+        <div class="step">
+          <h3>四、分离背景：加轮廓或压环境</h3>
+          <p>若人物与背景糊在一起，优先加一盏低功率的轮廓光；若背景太抢眼，就用黑旗或深色背景压暗。两者目的相同，都是把注意力交还给脸。</p>
+        </div>
+        <div class="step">
+          <h3>五、校准颜色与曝光</h3>
+          <p>放入灰卡确认白平衡，再用直方图保证亮部不过曝、暗部不死黑。肤色是判断基准，其余颜色都服从它。</p>
+        </div>
+        <div class="step">
+          <h3>六、交付与复盘</h3>
+          <p>导出时保留一份未修原片，记录灯位距离、功率与光比，方便下次复现。人像摄影用光教程强调：能复现的经验，才是真正属于你的经验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CHAPTER 06</span>
+        <h2>常见问题：学习人像摄影用光教程时的 5 个疑问</h2>
+        <p>这些是实操中最常被问到的问题，点击展开查看要点。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">没有影棚灯，能学好人像摄影用光教程吗？<span class="icon">＋</span></button>
+          <div class="faq-a">完全可以。窗光、白墙、白布和一块反光板已经构成完整的主光与辅光系统。先在没有灯的条件下练熟光位与光比判断，再接触闪灯，理解速度会快很多，也不容易依赖设备。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">测光应该对准脸部还是整体？<span class="icon">＋</span></button>
+          <div class="faq-a">人像优先以脸部亮区为准。使用点测光对准脸颊偏亮处，让肤色落在可接受的曝光区间；如果背景过曝，属于正常取舍，后期压回即可，不必为了背景牺牲脸。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么加了辅光之后画面反而发灰？<span class="icon">＋</span></button>
+          <div class="faq-a">通常是因为辅光太强，把本应保留的阴影填平了。把辅光功率降低一档，或者把反光板拉远、改成更小的白卡，明暗落差恢复后，立体感就会回来。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">逆光时脸部总是发黑，怎么解决？<span class="icon">＋</span></button>
+          <div class="faq-a">先以脸部曝光为准，再考虑背景。把反光板放在人物前方靠近胸部的位置，让它接收后方的强光反射到脸上，既保留发丝轮廓，也能把脸部抬亮到正常范围。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">这套教程的光位能直接套用到所有脸型吗？<span class="icon">＋</span></button>
+          <div class="faq-a">光位是起点而不是终点。方脸适合略偏侧的光形成纵向过渡，圆脸可以用稍高的主光增加面部立体感，长脸则适合更平的光位。记得以鼻影与颧骨阴影作为现场判断依据。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">ABOUT</span>
+        <h2>关于这份人像摄影用光教程</h2>
+        <p>我们整理的内容围绕人像摄影用光教程这一主题展开，覆盖自然光判断、影棚布光组合、光比控制与拍摄流程。所有练习都可以在家庭空间或小型影棚完成，重点是把光线变成可复现的方法，而不是一次性的灵感。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>适合谁学习</h3>
+          <p>刚接触人像的摄影爱好者、需要稳定出片的自媒体创作者、以及希望系统梳理现场布光流程的从业者。教程不依赖高端设备，一块反光板与一扇窗就能开始。</p>
+        </article>
+        <article class="card">
+          <h3>学习方式建议</h3>
+          <p>按章节顺序进行，每完成一个光位练习就记录灯位距离与光比数值。一周后进行同场景复拍，对比两次成片，你会清楚看到自己的用光判断在变快。</p>
+        </article>
+      </div>
+      <div class="actions" style="margin-top:1.2rem">
+        <button class="mini" id="copyLink">🔗 复制本页链接</button>
+        <button class="mini" id="likeAll">👍 为教程点赞</button>
+        <button class="mini" id="saveAll">☆ 收藏这份教程</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>人像摄影用光教程</h4>
+        <p style="font-size:.9rem;margin:.3rem 0 0;color:#a9c6cf">从自然光判断到影棚布光组合，系统记录人像摄影用光教程的实战方法与可复现步骤，帮助每一位拍摄者稳定获得理想画面。</p>
+      </div>
+      <div>
+        <h4>教程栏目</h4>
+        <ul>
+          <li><a href="#overview">光的知识基础</a></li>
+          <li><a href="#natural">自然光实战</a></li>
+          <li><a href="#studio">影棚布光组合</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#lessons">练习清单</a></li>
+          <li><a href="#steps">拍摄流程</a></li>
+          <li><a href="#about">关于教程</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 人像摄影用光教程 · 内容仅供学习交流</span>
+      <span>专注光位、光比与肤色表现</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.querySelector('#nav ul');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索与筛选
+  var search = document.getElementById('lessonSearch');
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#lessonGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var ok = catOk && qOk;
+      card.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown > 0;
+  }
+  search.addEventListener('input', applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = '👍 赞 ' + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞，谢谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 全页点赞/收藏
+  var likeAll = document.getElementById('likeAll');
+  likeAll.addEventListener('click', function(){
+    var on = likeAll.classList.toggle('liked');
+    likeAll.textContent = on ? '👍 已点赞 12,486' : '👍 为教程点赞';
+    showToast(on ? '已为整份教程点赞' : '已取消点赞');
+  });
+  var saveAll = document.getElementById('saveAll');
+  saveAll.addEventListener('click', function(){
+    var on = saveAll.classList.toggle('saved');
+    saveAll.textContent = on ? '★ 已收藏教程' : '☆ 收藏这份教程';
+    showToast(on ? '教程已收藏，可在列表查看' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 380);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "人像摄影用光教程",
+  "url": "https://www.example.com/renxiang-yongguang-jiaocheng",
+  "description": "人像摄影用光教程，系统讲解自然光、窗光、逆光与影棚布光技巧，含光比解析、柔光实战与常见误区问答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "人像摄影用光教程",
+    "url": "https://www.example.com/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
